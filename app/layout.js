@@ -1,0 +1,3 @@
+import "./globals.css";
+export const metadata={title:"FUE Furniture — Architectural Showroom | Demo",description:"Demo concept for FUE Luxury Furniture (@fue_luxury_furniture), New Cairo showroom, Damietta factory. Estimated demo prices, demo imagery."};
+export default function RootLayout({children}){return(<html lang="en" dir="ltr"><head><link rel="preconnect" href="https://fonts.googleapis.com"/><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"/></head><body>{children}</body></html>);}
